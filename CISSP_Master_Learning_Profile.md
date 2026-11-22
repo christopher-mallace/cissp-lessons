@@ -1,6 +1,6 @@
 # CISSP Master Learning Profile
 
-Last updated: 2026-11-11 01:05 ET
+Last updated: 2026-11-22 18:06 ET
 Version marker: V8-SEPARATE-20261111
 Source: Quantum Exams, "CISSP: 10 Question Quiz" — analyzed by Darla
 Exam: Mon Dec 21, 2026, 10:00 AM ET
@@ -64,6 +64,8 @@ Added 2026-11-05 at Christopher's direction; accepted by Rain as a standing inst
 
 ## Lessons delivered
 - 2026-11-05 — Lesson 1: Domain 1, BCP/BIA/DR decision order (Rain, in the "Recommend Shared Study Method" ChatGPT chat; generated manually ahead of the first scheduled run at Christopher's request)
+- 2026-11-11 — Lesson 2: Domain 1, Due care vs due diligence (Rain, in the "Recommend Shared Study Method" ChatGPT chat)
 
 ## Mastery log
 - Lesson 1 (Domain 1: BCP/BIA/DR decision order) — COMPLETED 2026-11-10 (recorded by Darla 2026-11-11 after a read-only verification of Rain's chat, reconciling Rain's Nov 11 report). Christopher worked the lesson in sections: Section 1 check answered Nov 6; Diagnostic Question 1 (shared authentication service, three RTOs) answered C on Nov 9 with reasoning evaluated as demonstrated; Section 2 (Recovery Objectives) Mastered Nov 9; Section 3 (Recovery Sites) Mastered Nov 9; Section 4 (BCP Testing) Mastered Nov 10. Final CISSP Assessment Nov 10 evening (acquisition scenario, FIRST action): Christopher answered C (engage business process owners to reassess business impacts, dependencies, and recovery requirements) and gave reasoning for C over D, which Rain evaluated as correct. Rain's assessment: all six competencies Demonstrated — business criticality vs technical dependencies; MTD, RTO and RPO; recovery-site selection; continuity testing; business-first decision sequencing; DestCert reasoning — "Lesson 1 is complete from my instructional assessment." Note: the original Nov 5 Part 8 scenario was superseded by the section-by-section delivery at Christopher's request; it is not the final assessment. Under Rule 6, scheduled lessons may now advance past Lesson 1.
+- Lesson 2 (Domain 1: Due care vs due diligence) — COMPLETED 2026-11-22 (recorded by Darla 2026-11-22 after a read-only verification of Rain's chat). Christopher worked the lesson Nov 18–20 and completed its final assessment on Nov 22 (shared manufacturing credentials scenario; the production line cannot be taken offline): Christopher answered B and, when Rain asked why B over C (formal risk acceptance by the business executive), reasoned that B implemented methods to address the risk immediately without impacting operations and also proposed a path forward to fully address the risk. Rain evaluated his reasoning: B is the BEST answer — immediate risk reduction without unnecessarily disrupting critical manufacturing operations, plus a long-term path toward individually accountable credentials. Rain's assessment: Demonstrated — Due care vs due diligence; Lesson 2's diagnostic checkpoint is passed, and Domain 1's two highest-priority reviews are finished for now. Rain paused advancement pending this recording; under Rule 6, scheduled lessons may now advance past Lesson 2 to Domain 3.
